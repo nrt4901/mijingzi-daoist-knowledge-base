@@ -1,0 +1,5 @@
+interface:
+  display_name: "米晶子道学资料学习"
+  short_description: "来源导向地学习和辨析张至顺相关资料"
+  default_prompt: "使用 $mijingzi-daoist-study 基于资料来源回答问题，并明确证据层级与安全边界。"
+

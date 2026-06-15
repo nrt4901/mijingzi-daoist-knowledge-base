@@ -1,0 +1,21 @@
+# Source documents and derived full-text corpora are intentionally private.
+*.pdf
+*.epub
+*.mobi
+*.azw3
+ocr-output/
+knowledge-base/corpus/
+knowledge-base/ocr-corpus/
+skill/mijingzi-daoist-study/references/corpus/
+skill/mijingzi-daoist-study/references/ocr-corpus/
+
+# Local and generated files
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
